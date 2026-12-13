@@ -6,8 +6,8 @@
 
 ### Experience
 - **Research & Teaching Assistant @ JKU, Linz (since Jan. 2026)**
-  - TA: Statistical Machine Learning (WS2026), Statistical Principles of Data Science (WS2026)
-  - RA: Multi-Study Factor Analysis [(De Vito and Avalos-Pacheco, 2025)](https://onlinelibrary.wiley.com/doi/10.1002/sim.70108)
+  - Dept. Data Acquisition & Data Quality
+  - Dept. Data Analytics & Econometrics
 - **Working Student @ Human8 *(2 years)***
   - R, VBA and SPSS automation
   - Data control
