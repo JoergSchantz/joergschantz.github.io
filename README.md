@@ -19,7 +19,7 @@
 - **Assistant @ Bayerische Staatsbibliothek München *(1 1/2 years)***
 
 ### Projects
-- MSc thesis: Efficient Gibbs Sampler using the l1-Ball prior for Factor Analysis (ongoing) 
+- MSc Thesis: Efficient Gibbs Sampler using the l1-Ball prior for Factor Analysis (ongoing) 
 - BSc Thesis: [Survey on Regularization Methods in Continual Learning](https://github.com/JoergSchantz/Survey_On_Continual_Learning)
 - R-Package: [kmeans-Hobbit](https://github.com/JoergSchantz/kmeansj)
 - Project paper: Graphical Concepts for Visualizing Uncertainty
