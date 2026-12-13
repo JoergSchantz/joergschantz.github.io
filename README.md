@@ -1,10 +1,13 @@
-# Statistician
+# Hello there!
 
 **Technical Skills: R, Python, MS PowerBI, MySQL, SPSS, JAVA, MS Office**
 
 **Languages: German (native), English (C1), French (B1)**
 
 ### Experience
+- **Research & Teaching Assistant @ JKU, Linz (since Jan. 2026)**
+  - TA: Statistical Machine Learning (WS2026), Statistical Principles of Data Science (WS2026)
+  - RA: Multi-Study Factor Analysis [(De Vito and Avalos-Pacheco, 2025)](https://onlinelibrary.wiley.com/doi/10.1002/sim.70108)
 - **Working Student @ Human8 *(2 years)***
   - R, VBA and SPSS automation
   - Data control
@@ -13,13 +16,13 @@
   - Power-BI Reports
   - Ad hoc analysis
   - MySQL data bank management
-- **Assistant @ Bayerische Staatsbibliothek München *(1 1/2 yeras)***
+- **Assistant @ Bayerische Staatsbibliothek München *(1 1/2 years)***
 
 ### Projects
-- Implementation: [One-layer-Classifier](https://github.com/JoergSchantz/NeuralNetwork)
-- BA Thesis: [Survey on Regularizations Methods in Continual Learning](https://github.com/JoergSchantz/Survey_On_Continual_Learning)
+- MSc thesis: Efficient Gibbs Sampler using the l1-Ball prior for Factor Analysis (ongoing) 
+- BSc Thesis: [Survey on Regularization Methods in Continual Learning](https://github.com/JoergSchantz/Survey_On_Continual_Learning)
 - R-Package: [kmeans-Hobbit](https://github.com/JoergSchantz/kmeansj)
-- Project paper: Grafical Concepts for Visualizing Uncertainty
+- Project paper: Graphical Concepts for Visualizing Uncertainty
 
 ### Education
 <table>
@@ -35,8 +38,7 @@
 	</tr>
 </table>
 
-### Hobbys
-I practice and teach Judo at my local sports club, SV Lohhof, to kids and adults.
-Aside from being a coach, I volunteered as "Jugendleitung" for 8 years. My tasks involved organizing tournaments, training camps and managing communications with our club members.
+### More about me
+In my free time I practice and teach Judo to kids and adults, at my local Judo club.
 
-I hold a C-level coaching certificate from the DOSB, a 2nd degree black belt and a Kyu grading licence.
+I hold a B-level coaching certificate from the German Olympic Sports Federation (DOSB), a 3rd degree black belt and a Kyu grading license.
