@@ -39,6 +39,6 @@
 </table>
 
 ### More about me
-In my free time I practice and teach Judo to kids and adults, at my local Judo club.
+In my free time I practice and teach Judo to kids and adults at my local Judo club.
 
 I hold a B-level coaching certificate from the German Olympic Sports Federation (DOSB), a 3rd degree black belt and a Kyu grading license.
